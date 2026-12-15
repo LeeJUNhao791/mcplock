@@ -1,0 +1,92 @@
+{
+  "servers": {
+    "github": {
+      "tools": [
+        {
+          "name": "gh_list_issues",
+          "description": "List open or closed issues for a repository.",
+          "inputSchema": {
+            "type": "object",
+            "required": ["repo"],
+            "properties": {
+              "repo": { "type": "string", "description": "owner/name repository slug" },
+              "state": { "type": "string", "enum": ["open", "closed", "all"] }
+            },
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "gh_create_comment",
+          "description": "Post a markdown comment on an existing GitHub issue.",
+          "inputSchema": {
+            "type": "object",
+            "required": ["repo", "issue_number", "body"],
+            "properties": {
+              "repo": { "type": "string" },
+              "issue_number": { "type": "integer" },
+              "body": { "type": "string" }
+            },
+            "additionalProperties": false
+          }
+        }
+      ]
+    },
+    "filesystem": {
+      "tools": [
+        {
+          "name": "fs_read_file",
+          "description": "Read a UTF-8 text file inside the allowed workspace directory.",
+          "inputSchema": {
+            "type": "object",
+            "required": ["path"],
+            "properties": {
+              "path": { "type": "string" }
+            },
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "fs_list_dir",
+          "description": "List immediate entries in a workspace directory.",
+          "inputSchema": {
+            "type": "object",
+            "required": ["path"],
+            "properties": {
+              "path": { "type": "string" }
+            },
+            "additionalProperties": false
+          }
+        }
+      ]
+    },
+    "docs-api": {
+      "tools": [
+        {
+          "name": "docs_search",
+          "description": "Search internal API reference pages by keyword.",
+          "inputSchema": {
+            "type": "object",
+            "required": ["query"],
+            "properties": {
+              "query": { "type": "string" },
+              "limit": { "type": "integer" }
+            },
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "docs_get_page",
+          "description": "Retrieve a single documentation page by slug.",
+          "inputSchema": {
+            "type": "object",
+            "required": ["slug"],
+            "properties": {
+              "slug": { "type": "string" }
+            },
+            "additionalProperties": false
+          }
+        }
+      ]
+    }
+  }
+}

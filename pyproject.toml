@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcplock"
+version = "0.1.0rc1"
+description = "The package-lock.json for AI Agent MCP configs: pin .mcp.json commands, tools/list schemas, and env allowlists in 15ms to stop MCP rug-pulls and config tampering."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "LeeJUNhao791"}]
+dependencies = []
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Topic :: Software Development :: Quality Assurance",
+  "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/LeeJUNhao791/mcplock"
+Repository = "https://github.com/LeeJUNhao791/mcplock"
+Issues = "https://github.com/LeeJUNhao791/mcplock/issues"
+
+[project.scripts]
+mcplock = "mcplock.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

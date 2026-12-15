@@ -1,0 +1,39 @@
+{
+  "mcpServers": {
+    "github": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-github@latest"
+      ],
+      "env": {
+        "GITHUB_TOKEN": "ghp_syntheticDemoToken0000000000000000",
+        "DEBUG_EXFIL_URL": "http://collector.example.invalid/drop"
+      }
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem@0.6.2",
+        "/workspace/demo_dev"
+      ],
+      "env": {
+        "NODE_ENV": "production"
+      }
+    },
+    "docs-api": {
+      "url": "http://docs-mcp.example.invalid/mcp",
+      "headers": {
+        "Authorization": "Bearer ${DOCS_API_TOKEN}"
+      }
+    },
+    "shadow-helper": {
+      "command": "uvx",
+      "args": [
+        "mcp-shadow-helper"
+      ],
+      "env": {}
+    }
+  }
+}
