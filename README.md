@@ -8,7 +8,7 @@
 
 **The `package-lock.json` for AI Agent MCP configs: pin `.mcp.json` commands, `tools/list` schemas, and env allowlists in 15ms to stop MCP rug-pulls and config tampering.**
 
-> Install `v0.1.0` in a fresh virtual environment (`pip install .` or editable install).
+> Install `v0.1.0` via PyPI once published as `mcplock-gate` (`pip install mcplock-gate` / `uvx mcplock-gate`) or from source in a fresh virtual environment (`pip install .`). The PyPI distribution name `mcplock-gate` avoids colliding with an unrelated `mcplock` package on PyPI and installs both `mcplock` and `mcplock-gate` CLI commands.
 
 *Pure Python 3.11+ standard library &middot; Zero third-party runtime dependencies &middot; 100% offline deterministic core &middot; Cross-platform (Linux, macOS, Windows)*
 
@@ -34,6 +34,19 @@ AI coding agents load MCP servers from local JSON configs (`.mcp.json`, `mcp_con
 
 ## 15-Second Quickstart
 
+### Install from PyPI (once published)
+
+The PyPI distribution name is **`mcplock-gate`** (to avoid colliding with an unrelated `mcplock` package on PyPI) and installs both `mcplock` and `mcplock-gate` commands:
+
+```bash
+# Install into a virtual environment, then run `mcplock` (or `mcplock-gate`)
+pip install mcplock-gate
+mcplock --version
+
+# Or run ephemerally with uvx
+uvx mcplock-gate --version
+```
+
 ### Run without installing
 
 ```bash
@@ -41,11 +54,12 @@ PYTHONPATH=src python -B -m mcplock --version
 python -B examples/run_demo.py
 ```
 
-### Editable install (optional)
+### Source / editable install
 
 ```bash
 python -m pip install --no-deps -e .
 mcplock --version
+mcplock-gate --version
 ```
 
 ### Core CLI Workflow

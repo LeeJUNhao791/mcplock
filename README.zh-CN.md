@@ -8,7 +8,7 @@
 
 **面向 AI Agent MCP 配置的 `package-lock.json`：15ms 离线锁定 `.mcp.json` 启动命令、`tools/list` Schema 与环境变量白名单，拦截 MCP Rug-Pull 与配置篡改。**
 
-> 建议在全新虚拟环境中安装 `v0.1.0`（`pip install .` 或可编辑安装）。
+> 发布至 PyPI 后可通过包名 `mcplock-gate` 安装 `v0.1.0`（`pip install mcplock-gate` / `uvx mcplock-gate`），也可在全新虚拟环境中从源码安装（`pip install .`）。PyPI 分发包命名为 `mcplock-gate` 以避免与 PyPI 上无关的 `mcplock` 包冲突，安装后同时提供 `mcplock` 与 `mcplock-gate` 两个 CLI 命令。
 
 *纯 Python 3.11+ 标准库 &middot; 零第三方运行时依赖 &middot; 100% 离线确定性内核 &middot; 跨平台（Linux / macOS / Windows）*
 
@@ -34,6 +34,19 @@ AI 编程 Agent 依赖本地 JSON 配置文件（`.mcp.json`、`mcp_config.json`
 
 ## 15 秒快速上手
 
+### 从 PyPI 安装（发布后可用）
+
+PyPI 分发包名为 **`mcplock-gate`**（避免与 PyPI 上无关的 `mcplock` 包冲突），安装后同时提供 `mcplock` 与 `mcplock-gate` 两个命令：
+
+```bash
+# 安装到虚拟环境后可直接运行 `mcplock`（或 `mcplock-gate`）
+pip install mcplock-gate
+mcplock --version
+
+# 或通过 uvx 临时运行
+uvx mcplock-gate --version
+```
+
 ### 免安装直接运行
 
 ```bash
@@ -41,11 +54,12 @@ PYTHONPATH=src python -B -m mcplock --version
 python -B examples/run_demo.py
 ```
 
-### 可选本地安装
+### 源码 / 可编辑安装
 
 ```bash
 python -m pip install --no-deps -e .
 mcplock --version
+mcplock-gate --version
 ```
 
 ### 核心工作流示例
