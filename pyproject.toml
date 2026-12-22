@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mcplock"
-version = "0.1.0rc1"
+version = "0.1.0"
 description = "The package-lock.json for AI Agent MCP configs: pin .mcp.json commands, tools/list schemas, and env allowlists in 15ms to stop MCP rug-pulls and config tampering."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -12,7 +12,7 @@ license = "MIT"
 authors = [{name = "LeeJUNhao791"}]
 dependencies = []
 classifiers = [
-  "Development Status :: 3 - Alpha",
+  "Development Status :: 4 - Beta",
   "Environment :: Console",
   "Intended Audience :: Developers",
   "Programming Language :: Python :: 3",

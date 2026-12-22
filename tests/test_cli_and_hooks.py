@@ -37,7 +37,7 @@ class TestCliAndHooks(unittest.TestCase):
     def test_version_flag(self) -> None:
         proc = _run_cli("--version")
         self.assertEqual(proc.returncode, 0)
-        self.assertIn("mcplock 0.1.0-preview.1", proc.stdout)
+        self.assertIn("mcplock 0.1.0", proc.stdout)
 
     def test_full_cli_three_state_exit_contract(self) -> None:
         clean_cfg = ROOT / "examples" / "v1_0_1_clean.mcp.json"

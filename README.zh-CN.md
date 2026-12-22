@@ -1,14 +1,14 @@
 # mcplock
 
 [![CI](https://github.com/LeeJUNhao791/mcplock/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/LeeJUNhao791/mcplock/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/mcplock?include_prereleases)](https://github.com/LeeJUNhao791/mcplock/releases)
+[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/mcplock)](https://github.com/LeeJUNhao791/mcplock/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 [English](README.md) | **简体中文**
 
 **面向 AI Agent MCP 配置的 `package-lock.json`：15ms 离线锁定 `.mcp.json` 启动命令、`tools/list` Schema 与环境变量白名单，拦截 MCP Rug-Pull 与配置篡改。**
 
-> 请在全新虚拟环境中安装此 GitHub 预览版。
+> 建议在全新虚拟环境中安装 `v0.1.0`（`pip install .` 或可编辑安装）。
 
 *纯 Python 3.11+ 标准库 &middot; 零第三方运行时依赖 &middot; 100% 离线确定性内核 &middot; 跨平台（Linux / macOS / Windows）*
 

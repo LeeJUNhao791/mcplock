@@ -1,14 +1,14 @@
 # mcplock
 
 [![CI](https://github.com/LeeJUNhao791/mcplock/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/LeeJUNhao791/mcplock/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/mcplock?include_prereleases)](https://github.com/LeeJUNhao791/mcplock/releases)
+[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/mcplock)](https://github.com/LeeJUNhao791/mcplock/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **English** | [简体中文](README.zh-CN.md)
 
 **The `package-lock.json` for AI Agent MCP configs: pin `.mcp.json` commands, `tools/list` schemas, and env allowlists in 15ms to stop MCP rug-pulls and config tampering.**
 
-> Install this GitHub preview in a fresh virtual environment.
+> Install `v0.1.0` in a fresh virtual environment (`pip install .` or editable install).
 
 *Pure Python 3.11+ standard library &middot; Zero third-party runtime dependencies &middot; 100% offline deterministic core &middot; Cross-platform (Linux, macOS, Windows)*
 
