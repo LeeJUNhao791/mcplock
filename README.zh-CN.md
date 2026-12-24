@@ -8,7 +8,7 @@
 
 **面向 AI Agent MCP 配置的 `package-lock.json`：15ms 离线锁定 `.mcp.json` 启动命令、`tools/list` Schema 与环境变量白名单，拦截 MCP Rug-Pull 与配置篡改。**
 
-> 发布至 PyPI 后可通过包名 `mcplock-gate` 安装 `v0.1.0`（`pip install mcplock-gate` / `uvx mcplock-gate`），也可在全新虚拟环境中从源码安装（`pip install .`）。PyPI 分发包命名为 `mcplock-gate` 以避免与 PyPI 上无关的 `mcplock` 包冲突，安装后同时提供 `mcplock` 与 `mcplock-gate` 两个 CLI 命令。
+> 发布至 PyPI 后可通过包名 `mcplock-gate` 安装 `v0.1.1`（`pip install mcplock-gate` / `uvx mcplock-gate`），也可在全新虚拟环境中从源码安装（`pip install .`）。PyPI 分发包命名为 `mcplock-gate` 以避免与 PyPI 上无关的 `mcplock` 包冲突，安装后同时提供 `mcplock` 与 `mcplock-gate` 两个 CLI 命令。
 
 *纯 Python 3.11+ 标准库 &middot; 零第三方运行时依赖 &middot; 100% 离线确定性内核 &middot; 跨平台（Linux / macOS / Windows）*
 

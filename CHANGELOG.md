@@ -2,6 +2,12 @@
 
 All notable changes to `mcplock` are documented in this file.
 
+## [v0.1.1] - 2026-12-24
+
+### Changed
+- Aligned `.github/workflows/publish-pypi.yml` (OIDC Trusted Publishing for `mcplock-gate`) and `MANIFEST.in` source-distribution packaging metadata inside the tagged `v0.1.1` release.
+- Bumped package version, CLI `--version` output (`mcplock 0.1.1`), SVG version badge, README references, and unit-test assertions from `0.1.0` to `0.1.1`.
+
 ## [v0.1.0] - 2026-12-22
 
 ### Changed

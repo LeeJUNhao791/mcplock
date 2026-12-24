@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mcplock-gate"
-version = "0.1.0"
+version = "0.1.1"
 description = "The package-lock.json for AI Agent MCP configs: pin .mcp.json commands, tools/list schemas, and env allowlists in 15ms to stop MCP rug-pulls and config tampering."
 readme = { file = "README.md", content-type = "text/markdown" }
 requires-python = ">=3.11"

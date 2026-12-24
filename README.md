@@ -8,7 +8,7 @@
 
 **The `package-lock.json` for AI Agent MCP configs: pin `.mcp.json` commands, `tools/list` schemas, and env allowlists in 15ms to stop MCP rug-pulls and config tampering.**
 
-> Install `v0.1.0` via PyPI once published as `mcplock-gate` (`pip install mcplock-gate` / `uvx mcplock-gate`) or from source in a fresh virtual environment (`pip install .`). The PyPI distribution name `mcplock-gate` avoids colliding with an unrelated `mcplock` package on PyPI and installs both `mcplock` and `mcplock-gate` CLI commands.
+> Install `v0.1.1` via PyPI once published as `mcplock-gate` (`pip install mcplock-gate` / `uvx mcplock-gate`) or from source in a fresh virtual environment (`pip install .`). The PyPI distribution name `mcplock-gate` avoids colliding with an unrelated `mcplock` package on PyPI and installs both `mcplock` and `mcplock-gate` CLI commands.
 
 *Pure Python 3.11+ standard library &middot; Zero third-party runtime dependencies &middot; 100% offline deterministic core &middot; Cross-platform (Linux, macOS, Windows)*
 
